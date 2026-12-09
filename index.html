@@ -153,14 +153,14 @@ section{position:relative}
 .stat strong{display:block;font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:clamp(46px,5vw,70px);line-height:1}
 .stat strong sup{color:var(--acc);font-size:.5em;vertical-align:top;margin-left:2px}
 .stat span{display:block;margin-top:10px;color:var(--muted);font-size:13px;line-height:1.45}
-.prod{display:grid;grid-template-columns:1fr 1.6fr auto;gap:30px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .4s var(--ease)}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 150px;gap:30px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .4s var(--ease)}
 .prod:first-of-type{border-top:1px solid var(--line)}
 .prod::before{content:"";position:absolute;inset:0;background:var(--soft);transform:scaleY(0);transform-origin:bottom;transition:transform .4s var(--ease);z-index:-1}
 .prod:hover{padding-left:20px;padding-right:20px}
 .prod:hover::before{transform:scaleY(1)}
 .prod h3{font-size:26px}
 .prod p{color:#666;font-size:14px;line-height:1.6;max-width:520px}
-.prod .tag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.prod .tag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap;text-align:right}
 .prod .tag.live{color:var(--acc)}
 
 /* skills stack */
@@ -355,11 +355,11 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <a class="card rv" href="#products">
         <div class="media">
           <div class="tags"><span>ERP</span><span>AI</span></div>
-          <img src="assets/work/warexx.svg" alt="WAREXX warehouse management dashboard placeholder" loading="lazy">
+          <img src="assets/work/warehouse-erp.svg" alt="Warehouse management dashboard placeholder" loading="lazy">
           <div class="view">View</div>
         </div>
         <div class="meta">
-          <div><h3 class="heading">WAREXX</h3><p>AI-powered ERP &amp; warehouse management. Created 4 workflows (purchase orders, invoices, goods receipt, dispatch) with payment integration.</p></div>
+          <div><h3 class="heading">Warehouse Management Software</h3><p>AI-powered ERP for warehouses. Created 4 workflows (purchase orders, invoices, goods receipt, dispatch) with payment integration.</p></div>
           <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </div>
       </a>
@@ -367,11 +367,11 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <a class="card rv d1" href="#products">
         <div class="media">
           <div class="tags"><span>React</span><span>FastAPI</span></div>
-          <img src="assets/work/essa.svg" alt="ESSA invoice upload and AI extraction placeholder" loading="lazy">
+          <img src="assets/work/business-platform.svg" alt="Invoice upload and AI extraction placeholder" loading="lazy">
           <div class="view">View</div>
         </div>
         <div class="meta">
-          <div><h3 class="heading">ESSA</h3><p>Business management platform: 18 mobile-first screens, a 285-endpoint FastAPI back end on 55 PostgreSQL tables, and invoice extraction with Claude Vision + OCR.</p></div>
+          <div><h3 class="heading">Business Management Platform</h3><p>18 mobile-first screens, a 285-endpoint FastAPI back end on 55 PostgreSQL tables, and invoice extraction with Claude Vision + OCR.</p></div>
           <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </div>
       </a>
@@ -379,11 +379,11 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <a class="card rv" href="#products">
         <div class="media">
           <div class="tags"><span>CRM</span><span>RBAC</span></div>
-          <img src="assets/work/teambridge.svg" alt="TeamBridge CRM and tasks board placeholder" loading="lazy">
+          <img src="assets/work/crm-workforce.svg" alt="CRM and tasks board placeholder" loading="lazy">
           <div class="view">View</div>
         </div>
         <div class="meta">
-          <div><h3 class="heading">TeamBridge</h3><p>CRM &amp; workforce management. Automated 4 workflows (CRM, tasks, attendance, employee management) with role-based access control.</p></div>
+          <div><h3 class="heading">CRM &amp; Workforce Software</h3><p>Automated 4 workflows (CRM, tasks, attendance, employee management) with role-based access control.</p></div>
           <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </div>
       </a>
@@ -391,11 +391,11 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <a class="card rv d1" href="#products">
         <div class="media">
           <div class="tags"><span>ERP</span><span>Textile</span></div>
-          <img src="assets/work/wewin.svg" alt="WeWin textile ERP production flow placeholder" loading="lazy">
+          <img src="assets/work/textile-erp.svg" alt="Textile ERP production flow placeholder" loading="lazy">
           <div class="view">View</div>
         </div>
         <div class="meta">
-          <div><h3 class="heading">WeWin</h3><p>Textile ERP. Developed 6 modules (orders, materials, inventory, production, dispatch, finance) for the yarn-to-fabric flow.</p></div>
+          <div><h3 class="heading">Textile ERP Software</h3><p>Developed 6 modules (orders, materials, inventory, production, dispatch, finance) for the yarn-to-fabric flow.</p></div>
           <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </div>
       </a>
@@ -449,8 +449,8 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
     <div class="stats">
       <div class="stat rv"><strong data-count="7">0</strong><span>Client products<br>built at Aavoraa</span></div>
       <div class="stat rv d1"><strong data-count="3">0</strong><span>Live in<br>production</span></div>
-      <div class="stat rv d2"><strong data-count="285">0</strong><span>REST endpoints<br>in ESSA's back end</span></div>
-      <div class="stat rv d3"><strong data-count="18">0</strong><span>Mobile-first<br>screens for ESSA</span></div>
+      <div class="stat rv d2"><strong data-count="285">0</strong><span>REST endpoints<br>in one platform's back end</span></div>
+      <div class="stat rv d3"><strong data-count="18">0</strong><span>Mobile-first<br>screens in one platform</span></div>
     </div>
 
     <div class="sec-head">
@@ -458,10 +458,10 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <p class="rv d1">Seven products across five domains: ERP, CRM, warehouse, education and AI.</p>
     </div>
 
-    <div class="prod rv"><h3 class="heading">WAREXX</h3><p>AI-powered ERP and warehouse management with purchase orders, invoices, goods receipt, dispatch and payments.</p><span class="tag">ERP · Warehouse</span></div>
-    <div class="prod rv"><h3 class="heading">ESSA</h3><p>Business management platform with product, purchase and document workflows, plus AI invoice extraction.</p><span class="tag">Business platform</span></div>
-    <div class="prod rv"><h3 class="heading">TeamBridge</h3><p>CRM, task, attendance and employee management with role-based access and workflow automation.</p><span class="tag">CRM · Workforce</span></div>
-    <div class="prod rv"><h3 class="heading">WeWin</h3><p>Textile ERP mapping the yarn-to-fabric process across orders, materials, inventory, production, dispatch and finance.</p><span class="tag">Textile ERP</span></div>
+    <div class="prod rv"><h3 class="heading">Warehouse Management Software</h3><p>AI-powered ERP with purchase orders, invoices, goods receipt, dispatch and payments.</p><span class="tag">ERP · Warehouse</span></div>
+    <div class="prod rv"><h3 class="heading">Business Management Platform</h3><p>Product, purchase and document workflows, plus AI invoice extraction.</p><span class="tag">Business platform</span></div>
+    <div class="prod rv"><h3 class="heading">CRM &amp; Workforce Software</h3><p>CRM, task, attendance and employee management with role-based access and workflow automation.</p><span class="tag">CRM · Workforce</span></div>
+    <div class="prod rv"><h3 class="heading">Textile ERP Software</h3><p>Mapping the yarn-to-fabric process across orders, materials, inventory, production, dispatch and finance.</p><span class="tag">Textile ERP</span></div>
     <div class="prod rv"><h3 class="heading">EDU 360</h3><p>Education management platform: functional modules, UI improvements, deployment and integration.</p><span class="tag">Education</span></div>
     <div class="prod rv"><h3 class="heading">iPlanet</h3><p>B2B / B2C platform: extended workflows with CRM and email integration.</p><span class="tag">B2B · B2C</span></div>
     <div class="prod rv"><h3 class="heading">Gizmo AI</h3><p>AI-powered application: AI feature integration and production release.</p><span class="tag">AI</span></div>
