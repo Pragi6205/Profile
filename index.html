@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Praghadeesh S | Software Engineer, Full Stack</title>
-<meta name="description" content="Praghadeesh S, a frontend-focused full-stack software engineer in Coimbatore. React, TypeScript, Python, FastAPI, Node.js, PostgreSQL.">
+<meta name="description" content="Praghadeesh S, a frontend-focused full-stack software engineer in Coimbatore. React, TypeScript, Python, FastAPI, Node.js, and PostgreSQL backup, recovery, migration and security.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -163,6 +163,16 @@ section{position:relative}
 .prod .tag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap;text-align:right}
 .prod .tag.live{color:var(--acc)}
 
+/* database */
+.database{background:var(--dark);color:#fff}
+.database .sec-head p{color:#a9a9a9}
+.db-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.14);border-left:1px solid rgba(255,255,255,.14)}
+.db-item{padding:36px 32px 34px;border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;transition:background .4s var(--ease),opacity 1s var(--ease),transform 1s var(--ease)}
+.db-item:hover{background:var(--dark-2)}
+.db-item h3{font-size:26px}
+.db-item p{margin:14px 0 26px;color:#b9b9b9;font-size:14.5px;line-height:1.65}
+.db-item .tools{margin-top:auto;font-size:12px;font-weight:600;line-height:1.5;color:#f07a52}
+
 /* skills stack */
 .skills{padding-bottom:60px}
 .stack{max-width:720px;margin:0 auto;position:relative}
@@ -171,8 +181,9 @@ section{position:relative}
 .skill-card:nth-child(2){background:var(--acc);color:#fff;top:150px}
 .skill-card:nth-child(3){background:#fff;color:var(--ink);border:1px solid var(--line);top:180px}
 .skill-card:nth-child(4){background:var(--dark-2);color:#fff;top:210px}
+.skill-card:nth-child(5){background:var(--acc);color:#fff;top:240px}
 .skill-card .q{font-family:Archivo,sans-serif;font-weight:800;font-size:54px;line-height:1;color:var(--acc)}
-.skill-card:nth-child(2) .q{color:#fff}
+.skill-card:nth-child(2) .q,.skill-card:nth-child(5) .q{color:#fff}
 .skill-card h3{font-size:clamp(30px,3.4vw,44px);margin:14px 0 20px}
 .skill-card .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:560px}
 .skill-card .chips span{font-size:13px;font-weight:600;padding:8px 14px;border:1px solid rgba(255,255,255,.25)}
@@ -269,6 +280,7 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
   .step:nth-child(even) p{margin-left:0}
   .step .dot,.step:nth-child(odd) .dot,.step:nth-child(even) .dot{left:0;right:auto;top:60px}
   .stats{grid-template-columns:1fr 1fr}
+  .db-grid{grid-template-columns:1fr 1fr}
   .stat:nth-child(2){border-right:0}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .prod{grid-template-columns:1fr;gap:8px}
@@ -281,6 +293,8 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
   :root{--wrap:calc(100% - 40px)}
   .pad{padding:90px 0}
   .about-grid{grid-template-columns:1fr}
+  .db-grid{grid-template-columns:1fr}
+  .db-item{padding:30px 24px}
   .skill-card{padding:44px 26px;min-height:360px}
   .skill-card .icon{right:-8px;top:-24px;width:56px;height:56px;font-size:17px}
   .c-card{grid-template-columns:1fr}
@@ -307,6 +321,7 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
       <li><a href="#about">About</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#process">Process</a></li>
+      <li><a href="#database">Database</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -464,13 +479,31 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
     <div class="prod rv"><h3 class="heading">CRM &amp; Workforce Software</h3><p>CRM, task, attendance and employee management with role-based access and workflow automation.</p><span class="tag">CRM · Workforce</span></div>
     <div class="prod rv"><h3 class="heading">Textile ERP Software</h3><p>Mapping the yarn-to-fabric process across orders, materials, inventory, production, dispatch and finance.</p><span class="tag">Textile ERP</span></div>
     <div class="prod rv"><h3 class="heading">Education Management Platform</h3><p>Functional modules, UI improvements, deployment and integration.</p><span class="tag">Education</span></div>
-    <div class="prod rv"><h3 class="heading">B2B &amp; B2C Platform</h3><p>Extended workflows with CRM and email integration.</p><span class="tag">B2B · B2C</span></div>
+    <div class="prod rv"><h3 class="heading">B2B &amp; B2C Platform</h3><p>Extended workflows with CRM and email integration, and moved its MongoDB database to Atlas.</p><span class="tag">B2B · B2C</span></div>
     <div class="prod rv"><h3 class="heading">AI-Powered Application</h3><p>AI feature integration and production release.</p><span class="tag">AI</span></div>
   </div>
 </section>
 
+<!-- ================= DATABASE ================= -->
+<section class="pad database" id="database">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="heading ring-title rv">Database work</h2>
+      <p class="rv d1">What I built to keep client data backed up, correct and secure. Mostly PostgreSQL, with some MongoDB.</p>
+    </div>
+    <div class="db-grid">
+      <article class="db-item rv"><h3 class="heading">Backup and recovery</h3><p>Nightly backups with integrity checks, keeping 30 daily and 12 monthly copies. A restore saves the current data first, then runs in a single transaction.</p><span class="tools">pg_dump, pg_restore, SHA-256</span></article>
+      <article class="db-item rv d1"><h3 class="heading">Root cause analysis</h3><p>Traced a stock valuation error on 11 migrated products to average costing on negative balances. Fixed the formula and added a regression test.</p><span class="tools">Python, SQL</span></article>
+      <article class="db-item rv d2"><h3 class="heading">Connection troubleshooting</h3><p>A tester for client database servers that tells login, access rule, SSL, port and permission failures apart, and lists the steps to fix each one.</p><span class="tools">PostgreSQL, FastAPI, pg_hba</span></article>
+      <article class="db-item rv"><h3 class="heading">Migration and ETL</h3><p>Moved data from SQLite to PostgreSQL with row counts compared table by table, and MongoDB from a local server to Atlas. Wrote a loader for legacy JSON data.</p><span class="tools">psycopg, mongodump, mongorestore</span></article>
+      <article class="db-item rv d1"><h3 class="heading">Design and performance</h3><p>Designed 6 tables for store transfers and promotions, with foreign keys and indexes. Fixed dashboard queries that hung on parallel joins.</p><span class="tools">SQLAlchemy, PostgreSQL</span></article>
+      <article class="db-item rv d2"><h3 class="heading">Security and access</h3><p>Read-only sessions, encrypted passwords and typed confirmation before connecting to production. The app runs on its own login, not the admin account.</p><span class="tools">PostgreSQL roles, Windows DPAPI</span></article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= SKILLS ================= -->
-<section class="skills" id="skills">
+<section class="skills" id="skills" style="padding-top:130px">
   <div class="wrap">
     <div class="sec-head" style="justify-content:center;text-align:center">
       <h2 class="heading ring-title rv">What I work with</h2>
@@ -480,8 +513,11 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
         <div class="chips"><span>TypeScript</span><span>JavaScript</span><span>React.js</span><span>Next.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>State management</span><span>Responsive design</span></div>
         <p class="who">Interfaces people enjoy using</p></div>
       <div class="skill-card"><span class="icon">BE</span><div class="q">{ }</div><h3 class="heading">Backend</h3>
-        <div class="chips"><span>Python</span><span>FastAPI</span><span>Node.js</span><span>REST APIs</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>MongoDB</span><span>Authentication</span></div>
+        <div class="chips"><span>Python</span><span>FastAPI</span><span>Node.js</span><span>REST APIs</span><span>SQLAlchemy</span><span>Flask</span><span>Authentication</span></div>
         <p class="who">APIs that hold up in production</p></div>
+      <div class="skill-card"><span class="icon">DB</span><div class="q">≡</div><h3 class="heading">Database</h3>
+        <div class="chips"><span>PostgreSQL</span><span>SQL</span><span>MongoDB</span><span>SQLite</span><span>Backup and recovery</span><span>Data migration</span><span>Database design</span><span>Indexing</span><span>Access control</span></div>
+        <p class="who">Data you can restore and trust</p></div>
       <div class="skill-card"><span class="icon">AI</span><div class="q">✦</div><h3 class="heading">Tools, AI &amp; Mobile</h3>
         <div class="chips"><span>Flutter</span><span>AWS</span><span>Docker</span><span>CI/CD</span><span>Git</span><span>GitHub</span><span>Claude API</span><span>OCR</span></div>
         <p class="who">From commit to deployment</p></div>
@@ -526,9 +562,10 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
     <div class="faq rv d1">
       <div class="faq-item open"><button aria-expanded="true">What kind of work do you do?<i></i></button><div class="ans"><div><p>I build full-stack web products: responsive React and TypeScript front ends and the REST APIs behind them. At Aavoraa that means ERP, CRM and warehouse platforms for clients, three of which are live in production.</p></div></div></div>
       <div class="faq-item"><button aria-expanded="false">Which tech stack do you use?<i></i></button><div class="ans"><div><p>React, Next.js, TypeScript and Tailwind CSS on the front end; Python (FastAPI, SQLAlchemy) and Node.js on the back end; PostgreSQL and MongoDB for data; Docker, AWS and CI/CD for shipping; and Flutter for mobile.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">Do you work on databases too?<i></i></button><div class="ans"><div><p>Yes. I mainly work with PostgreSQL: backups and restores, server setup, data migration, table design, access control and troubleshooting. I have also moved a MongoDB database to Atlas.</p></div></div></div>
       <div class="faq-item"><button aria-expanded="false">Do you design as well as code?<i></i></button><div class="ans"><div><p>Yes. I worked as a UI/UX designer before moving into development, so I'm comfortable going from Figma wireframes and prototypes to production code.</p></div></div></div>
       <div class="faq-item"><button aria-expanded="false">Have you worked with AI features?<i></i></button><div class="ans"><div><p>Yes. I built invoice extraction using Claude Vision and OCR that reads PDF, JPG, PNG and WebP files, pulls out the fields and validates line totals, tax and grand total.</p></div></div></div>
-      <div class="faq-item"><button aria-expanded="false">Are you open to new roles?<i></i></button><div class="ans"><div><p>Yes. I'm open to software engineering roles, full-stack or frontend focused. The quickest way to reach me is email at praghadeesh6205@gmail.com.</p></div></div></div>
+      <div class="faq-item"><button aria-expanded="false">Are you open to new roles?<i></i></button><div class="ans"><div><p>Yes. I'm open to full-stack, frontend and database engineering roles. The quickest way to reach me is email at praghadeesh6205@gmail.com.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -566,7 +603,7 @@ footer{background:var(--dark);color:#fff;padding:110px 0 40px;margin-top:130px}
   <div class="wrap">
     <div class="foot">
       <nav class="foot-links" aria-label="Footer">
-        <a href="#home">Home</a><a href="#work">Work</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#work">Work</a><a href="#process">Process</a><a href="#database">Database</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
       </nav>
       <div class="col">
         <div><h4>[ Email ]</h4><a href="mailto:praghadeesh6205@gmail.com">praghadeesh6205@gmail.com</a></div>
